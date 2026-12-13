@@ -1,0 +1,72 @@
+{
+  "topic": "commerce.public.commandes",
+  "partition": 0,
+  "fields": [
+    "offset",
+    "id",
+    "op"
+  ],
+  "records": [
+    [
+      8,
+      3,
+      "c"
+    ],
+    [
+      9,
+      4,
+      "c"
+    ],
+    [
+      10,
+      4,
+      "u"
+    ],
+    [
+      11,
+      4,
+      "u"
+    ],
+    [
+      12,
+      4,
+      "d"
+    ],
+    [
+      13,
+      4,
+      "tombstone"
+    ],
+    [
+      14,
+      5,
+      "c"
+    ],
+    [
+      15,
+      6,
+      "c"
+    ],
+    [
+      16,
+      6,
+      "u"
+    ],
+    [
+      17,
+      6,
+      "u"
+    ],
+    [
+      18,
+      6,
+      "d"
+    ],
+    [
+      19,
+      6,
+      "tombstone"
+    ]
+  ],
+  "key_and_raw_value_match": true
+}

@@ -1,0 +1,1 @@
+{"topic":"commerce.public.commandes","partition":0,"offset":349,"timestamp":1797184717861,"key":"{\"schema\":{\"type\":\"struct\",\"fields\":[{\"type\":\"int64\",\"optional\":false,\"default\":0,\"field\":\"id\"}],\"optional\":false,\"name\":\"commerce.public.commandes.Key\"},\"payload\":{\"id\":222}}","op":"","tombstone":true}

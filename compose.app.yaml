@@ -1,0 +1,31 @@
+x-app: &app
+  image: projet1-cdc-ui:1.0
+  build: ./app
+  healthcheck:
+    test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8501/_stcore/health',timeout=3)"]
+    interval: 8s
+    timeout: 5s
+    retries: 10
+
+services:
+  boutique:
+    <<: *app
+    command: ["boutique.py"]
+    ports: ["127.0.0.1:8501:8501"]
+    environment:
+      SHOP_PASSWORD: ${SHOP_PASSWORD:?SHOP_PASSWORD}
+  ventes:
+    <<: *app
+    command: ["ventes.py"]
+    ports: ["127.0.0.1:8502:8501"]
+    environment:
+      TARGET_READ_PASSWORD: ${TARGET_READ_PASSWORD:?TARGET_READ_PASSWORD}
+  suivi:
+    <<: *app
+    command: ["suivi.py"]
+    ports: ["127.0.0.1:8503:8501"]
+    environment:
+      SOURCE_READ_PASSWORD: ${SOURCE_READ_PASSWORD:?SOURCE_READ_PASSWORD}
+      TARGET_READ_PASSWORD: ${TARGET_READ_PASSWORD:?TARGET_READ_PASSWORD}
+    volumes:
+      - ./data/nifi-output:/archive:ro

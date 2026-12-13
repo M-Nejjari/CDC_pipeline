@@ -1,0 +1,24 @@
+{
+  "name": "postgres-commandes",
+  "config": {
+    "connector.class": "io.debezium.connector.postgresql.PostgresConnector",
+    "tasks.max": "1",
+    "database.hostname": "postgres",
+    "database.port": "5432",
+    "database.user": "debezium",
+    "database.password": "${env:DEBEZIUM_PASSWORD}",
+    "database.dbname": "commandes",
+    "topic.prefix": "commerce",
+    "plugin.name": "pgoutput",
+    "slot.name": "debezium_commandes",
+    "publication.name": "dbz_publication_commandes",
+    "publication.autocreate.mode": "disabled",
+    "table.include.list": "public.commandes",
+    "snapshot.mode": "initial",
+    "tombstones.on.delete": "true",
+    "key.converter": "org.apache.kafka.connect.json.JsonConverter",
+    "key.converter.schemas.enable": "true",
+    "value.converter": "org.apache.kafka.connect.json.JsonConverter",
+    "value.converter.schemas.enable": "true"
+  }
+}

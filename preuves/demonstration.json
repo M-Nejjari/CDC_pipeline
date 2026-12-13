@@ -1,0 +1,255 @@
+[
+  {
+    "utc": "2026-12-13T17:54:28.140+00:00",
+    "etape": "reference",
+    "lot": "demo-e71e429766414bdeacc452bc65031ffd",
+    "id": 121,
+    "source": [
+      "EN_ATTENTE",
+      "125.00",
+      "MAD"
+    ],
+    "cible": [
+      "EN_ATTENTE",
+      "125.00",
+      "MAD"
+    ],
+    "lag": 0,
+    "partitions": [
+      [
+        0,
+        143,
+        143
+      ]
+    ]
+  },
+  {
+    "utc": "2026-12-13T17:54:28.687+00:00",
+    "etape": "pause",
+    "sink": "postgres-sink-commandes",
+    "taches": "PAUSED",
+    "source": "RUNNING"
+  },
+  {
+    "utc": "2026-12-13T17:54:30.330+00:00",
+    "etape": "pendant_pause",
+    "id": 121,
+    "source": [
+      "PAYEE",
+      "125.00",
+      "MAD"
+    ],
+    "cible": [
+      "EN_ATTENTE",
+      "125.00",
+      "MAD"
+    ],
+    "audit": "commerce.public.commandes-0-143.jsonl",
+    "lot_de": 100,
+    "premier": 122,
+    "dernier": 221,
+    "lag": 101,
+    "partitions": [
+      [
+        0,
+        143,
+        244
+      ]
+    ]
+  },
+  {
+    "utc": "2026-12-13T17:54:46.857+00:00",
+    "etape": "reprise",
+    "sink": "RUNNING"
+  },
+  {
+    "utc": "2026-12-13T17:55:28.429+00:00",
+    "etape": "comparaison",
+    "id": 121,
+    "cible": [
+      "PAYEE",
+      "125.00",
+      "MAD"
+    ],
+    "nombre": 101,
+    "absentes": [],
+    "en_trop": [],
+    "divergentes": [],
+    "lag": 0,
+    "partitions": [
+      [
+        0,
+        244,
+        244
+      ]
+    ]
+  },
+  {
+    "utc": "2026-12-13T17:56:28.412+00:00",
+    "etape": "suppression",
+    "id": 121,
+    "historique": [
+      [
+        142,
+        "c"
+      ],
+      [
+        143,
+        "u"
+      ],
+      [
+        244,
+        "d"
+      ],
+      [
+        245,
+        "tombstone"
+      ]
+    ],
+    "restantes": 100,
+    "empreinte": "ef03f9f05483d2d26b9b65084a2778f6ec21a463733e92ef1fdb2d62441b7657",
+    "lag": 0,
+    "partitions": [
+      [
+        0,
+        246,
+        246
+      ]
+    ]
+  },
+  {
+    "utc": "2026-12-13T17:57:28.616+00:00",
+    "etape": "reference",
+    "lot": "demo-dc8148b585e246118349701b8a5e985f",
+    "id": 222,
+    "source": [
+      "EN_ATTENTE",
+      "125.00",
+      "MAD"
+    ],
+    "cible": [
+      "EN_ATTENTE",
+      "125.00",
+      "MAD"
+    ],
+    "lag": 0,
+    "partitions": [
+      [
+        0,
+        247,
+        247
+      ]
+    ]
+  },
+  {
+    "utc": "2026-12-13T17:57:28.709+00:00",
+    "etape": "pause",
+    "sink": "postgres-sink-commandes",
+    "taches": "PAUSED",
+    "source": "RUNNING"
+  },
+  {
+    "utc": "2026-12-13T17:57:30.814+00:00",
+    "etape": "pendant_pause",
+    "id": 222,
+    "source": [
+      "PAYEE",
+      "125.00",
+      "MAD"
+    ],
+    "cible": [
+      "EN_ATTENTE",
+      "125.00",
+      "MAD"
+    ],
+    "audit": "commerce.public.commandes-0-247.jsonl",
+    "lot_de": 100,
+    "premier": 223,
+    "dernier": 322,
+    "lag": 101,
+    "partitions": [
+      [
+        0,
+        247,
+        348
+      ]
+    ]
+  },
+  {
+    "utc": "2026-12-13T17:57:47.351+00:00",
+    "etape": "reprise",
+    "sink": "RUNNING"
+  },
+  {
+    "utc": "2026-12-13T17:58:29.031+00:00",
+    "etape": "comparaison",
+    "id": 222,
+    "cible": [
+      "PAYEE",
+      "125.00",
+      "MAD"
+    ],
+    "nombre": 101,
+    "absentes": [],
+    "en_trop": [],
+    "divergentes": [],
+    "lag": 0,
+    "partitions": [
+      [
+        0,
+        348,
+        348
+      ]
+    ]
+  },
+  {
+    "utc": "2026-12-13T17:59:29.217+00:00",
+    "etape": "suppression",
+    "id": 222,
+    "historique": [
+      [
+        246,
+        "c"
+      ],
+      [
+        247,
+        "u"
+      ],
+      [
+        348,
+        "d"
+      ],
+      [
+        349,
+        "tombstone"
+      ]
+    ],
+    "restantes": 100,
+    "empreinte": "c5e2d8a5a454a6107265eb9cebbe7da71e4e689865a2947218371380c2522037",
+    "lag": 0,
+    "partitions": [
+      [
+        0,
+        350,
+        350
+      ]
+    ]
+  },
+  {
+    "utc": "2026-12-13T17:59:29.759+00:00",
+    "etape": "PASS",
+    "lots_intacts": 2,
+    "source": "RUNNING",
+    "sink": "RUNNING",
+    "nifi": {
+      "lag": 0,
+      "partitions": [
+        [
+          0,
+          350,
+          350
+        ]
+      ]
+    }
+  }
+]

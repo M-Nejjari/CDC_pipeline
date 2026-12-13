@@ -1,0 +1,28 @@
+{
+  "name": "postgres-sink-commandes",
+  "config": {
+    "connector.class": "io.debezium.connector.jdbc.JdbcSinkConnector",
+    "tasks.max": "1",
+    "topics": "commerce.public.commandes",
+    "connection.url": "jdbc:postgresql://postgres-sink:5432/commandes_cible",
+    "connection.username": "sink_user",
+    "connection.password": "${env:SINK_PASSWORD}",
+    "collection.name.format": "commandes",
+    "insert.mode": "upsert",
+    "primary.key.mode": "record_key",
+    "primary.key.fields": "id",
+    "delete.enabled": "true",
+    "schema.evolution": "none",
+    "batch.size": "1",
+    "flush.max.retries": "3",
+    "flush.retry.delay.ms": "1000",
+    "errors.tolerance": "none",
+    "errors.log.enable": "true",
+    "errors.log.include.messages": "false",
+    "key.converter": "org.apache.kafka.connect.json.JsonConverter",
+    "key.converter.schemas.enable": "true",
+    "value.converter": "org.apache.kafka.connect.json.JsonConverter",
+    "value.converter.schemas.enable": "true",
+    "use.time.zone": "UTC"
+  }
+}
